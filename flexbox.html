@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .cl{
+            width:80vw;
+/* when we dont give the size it gives default height as ber the boxes align in the container */
+            height: 90vh;
+            /* padding: 6px; */
+            border: 2px solid black;
+            display:flex;
+            /* flex-direction:column;
+             */
+            /* by default row */
+            flex-direction:row;
+            /* we can apply also row-reverse,column-reverse */
+            justify-content:flex-start;
+            /* this is main axis alignment which depend on the flex-direction */
+            /* space-around,space-between.flex-start are the values of it */
+            align-items:flex-start;
+/* this is cross axis alignment which depend on the flex-direction */
+ flex-wrap: wrap;
+  /* jab apun mobile pe dekh te hai the boxes are the goes out of the container so we use flex-wrap */
+  /* if we dont give the padding and the margin it is give by using the gap property */
+gap:20px;
+        }
+        .box{
+            height: 56px;
+               width : 100px;  
+            /* margin:5px; */
+            border: 2px solid black;
+           flex-grow: 2;
+           /* it help tot ake the full width  by default it is 0*/
+          flex-basis:10vw ;
+
+        }
+        #box1{
+          /* align-self: flex-start; */
+             /* it means it the boxs are align-item flex-end,if we want 1 of the box flex-start so we use the items-self */
+             /* flex-grow: 3; */
+             /* thw width of the box1 increase than other boxes */
+              flex-shrink:3;
+             /* it means the width of the box1 decrease than other boxes */
+flex:1 1 200px;
+/* flex: grow shrink basis */
+        }
+    </style>
+</head>
+<body>
+     <div class="cl">
+        <div div class="box" id="box1">box1</div>
+       <div class="box">box2</div>
+         <div class="box">box3</div>
+          <div class="box">box4</div>
+           <div class="box">box5</div>
+           
+     </div>
+</body>
+</html>

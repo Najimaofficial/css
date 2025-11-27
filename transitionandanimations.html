@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            background-color: blueviolet;
+        }
+        .box{
+            height45px ;
+            width: 45px;
+            margin:3px;
+            background-color: aquamarine;
+            /* transition: width 0.3s ease 3s;
+             */
+             animation:hary-dance 0.5s ease 0.1s 3 normal ;
+        }
+        @keyframes hary-dance{
+
+            from{
+                width: 45px;
+            }
+            to{
+             width: 45vw;   
+            }
+        }
+
+        
+    </style>
+</head>
+<body>
+  <div class="container">
+    <div class="box">box1</div>
+    <div class="box">box2</div>
+    <div class="box">box3</div>
+    <div class="box">box4</div>
+    <div class="box">box5</div>
+  </div>  
+</body>
+</html>

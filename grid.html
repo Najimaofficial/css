@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    .container {
+      border:2px solid black;
+      display: grid;
+      grid-template-columns: 200px 1fr 1fr 1fr;
+      /* shotand=> grid-template-column:repeat(5,1fr);*/
+      /* basic we use the grid-template-columns: ; */
+      grid-template-rows: 1fr 1fr;
+      gap:20px;
+      /* we can also give gap between the row or cols by using row-gap or the column-gap */
+
+    }
+    .box{
+      border: 2px solid black;
+      background-color: blue;
+    }
+    #box1{
+      grid-column: 1/3;
+      /* means box1 take 2column */
+      grid-row: 1/3;
+      it is not easy so we use
+      grid-column: span 2;
+    }
+    .con{
+       display: grid;
+ grid-template-areas:
+"header header"
+"sidebar content"
+"footer footer";
+ grid-template-columns: 1fr 3fr;
+ grid-template-rows: auto 1fr auto;
+    }
+   header { grid-area: header; }
+.sidebar { grid-area: sidebar; }
+.content { grid-area: content; }
+.footer { grid-area: footer;  
+  </style>
+  <body>
+    <div class="container">
+      <div class="box" id="box1">i am box1</div>
+      <div class="box">i am box1</div>
+      <div class="box">i am box1</div>
+      <div class="box">i am box1</div>
+      <div class="box">i am box1</div>
+      <div class="box">i am box1</div>
+    </div>
+
+    <h1>example lets take another container</h1>
+  <div class="con">
+    <div class="box">hea</div>
+    
+      <div class="box">sidebar</div>
+      <div class="box">content</div>
+      <div class="box">fotter</div>
+    
+    </div>
+  </body>
+</html>
